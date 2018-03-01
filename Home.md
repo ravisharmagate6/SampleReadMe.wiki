@@ -107,7 +107,7 @@ Download the setup and follow the instruction as descibe in the followin url
 ```
 <add key="DocumentsPath" value="E:\xxx\xxx\xxx\xxx\xxx\web\KnightCarrier.Web\"/>
 ```
-##### Connecton String
+##### Database Connecton String
 ```
 <add name="DefaultConnection" connectionString="Data Source=your Db name;initial catalog=KnightCarrier;user id=your user name;password=your db password ;" providerName="System.Data.SqlClient"/>
     <add name="KnightCarrierEntities" connectionString="metadata=res://*/Store.KnightCarrierModel.csdl|res://*/Store.KnightCarrierModel.ssdl|res://*/Store.KnightCarrierModel.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=your db name ;initial catalog=KnightCarrier;user id=your db user name;password=your db Password ;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient"/>
