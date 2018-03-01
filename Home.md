@@ -88,3 +88,6 @@ Download the setup and follow the instruction as descibe in the followin url
 
 #### Setting Firebase Cloud Messaging(FCM)
 [FCM](https://firebase.google.com/docs/cloud-messaging/)
+
+#### Install Signal R
+[Signal R](https://www.nuget.org/packages/microsoft.aspnet.signalr)
