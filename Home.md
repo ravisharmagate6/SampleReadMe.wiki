@@ -94,3 +94,7 @@ Download the setup and follow the instruction as descibe in the followin url
 
 #### Downloading and Installing React.Net
 [React.Net](https://reactjs.net/getting-started/download.html)
+
+
+#### Getting Started with Azure DocumentDB 
+[Azure DocumentDB](https://docs.microsoft.com/en-us/azure/cosmos-db/sql-api-get-started)
