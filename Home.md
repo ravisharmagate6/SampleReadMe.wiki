@@ -85,3 +85,6 @@ Download the setup and follow the instruction as descibe in the followin url
 
 #### Download and Install WPS
 [WPS](https://www.wps.com/download/)
+
+#### Setting Firebase Cloud Messaging(FCM)
+[FCM](https://firebase.google.com/docs/cloud-messaging/)
