@@ -78,6 +78,6 @@ Download the setup and follow the instruction as descibe in the followin url
 [MS Sql Server](https://www.microsoft.com/en-us/download/details.aspx?id=53168)
 
 ### Get Google API keys for Map
-[Google API Key](https://developers.google.com/maps/documentation/javascript/get-api-key)
+[Google Map Key](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
 
