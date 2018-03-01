@@ -77,7 +77,7 @@ Download the setup and follow the instruction as descibe in the followin url
 #### Install MS Sql Server 2014 and above
 [MS Sql Server](https://www.microsoft.com/en-us/download/details.aspx?id=53168)
 
-#### Get Google API keys for Map
+#### Google API keys for Map
 [Google Map Key](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
 #### Install fireBase
