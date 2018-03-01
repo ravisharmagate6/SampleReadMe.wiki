@@ -101,3 +101,5 @@ Download the setup and follow the instruction as descibe in the followin url
 
 ###  Configurations
 
+#### Document path setting in Web.config
+
