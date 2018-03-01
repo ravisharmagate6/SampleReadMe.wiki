@@ -104,5 +104,6 @@ Download the setup and follow the instruction as descibe in the followin url
 #### Setting in Web.config
 
 ##### Document Path
-add key="DocumentsPath" value="E:\xxx\xxx\xxx\xxx\xxx\web\KnightCarrier.Web\"
-
+```
+<add key="DocumentsPath" value="E:\xxx\xxx\xxx\xxx\xxx\web\KnightCarrier.Web\"/>
+```
