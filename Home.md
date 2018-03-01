@@ -99,5 +99,5 @@ Download the setup and follow the instruction as descibe in the followin url
 #### Getting Started with Azure DocumentDB 
 [Azure DocumentDB](https://docs.microsoft.com/en-us/azure/cosmos-db/sql-api-get-started)
 
-###Configurations
+###  Configurations
 
