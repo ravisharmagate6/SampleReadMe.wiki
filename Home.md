@@ -119,3 +119,18 @@ Download the setup and follow the instruction as descibe in the followin url
 ````
  <add key="database" value="your db name"/>
 `````
+##### SMTP Setting for mails
+
+````
+ <system.net>
+    <mailSettings>
+      <smtp>
+        <network host="your smtp server" userName="your smtp user name" password="smtp password" port="587" enableSsl="true"/>
+      </smtp>
+    </mailSettings>
+  </system.net>
+````
+##### Email from setting
+````
+  <add key="FromEmailAddress" value="donotreply@xyz.com"/>
+`````
