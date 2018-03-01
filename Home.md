@@ -83,3 +83,5 @@ Download the setup and follow the instruction as descibe in the followin url
 #### Install fireBase
 [Firebase](https://firebase.google.com/docs/database/rest/start)
 
+#### Download and Install WPS
+[WPS](https://www.wps.com/download/)
