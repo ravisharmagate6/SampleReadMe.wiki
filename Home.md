@@ -91,3 +91,6 @@ Download the setup and follow the instruction as descibe in the followin url
 
 #### Install Signal R
 [Signal R](https://www.nuget.org/packages/microsoft.aspnet.signalr)
+
+#### Downloading and Installing React.Net
+[React.Net](https://reactjs.net/getting-started/download.html)
