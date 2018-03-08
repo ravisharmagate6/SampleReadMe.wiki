@@ -8,7 +8,7 @@ http://dev.knightlogistics.com/webapi//swagger/ui/index#/
 ![swager-index](https://user-images.githubusercontent.com/11072932/37144930-8101a61c-22e5-11e8-9c2c-f157bbbd6eaf.png)
 
 
-Bearer Token-based Authentication is used in Getting data. The token has to be obtained by calling /api/user/SignIn method by providing the parameter in it.
+Bearer Token-based Authentication is used in Getting data. The token has to be obtained by calling "/api/user/SignIn" method by providing the parameter in it.
 This URL can be accessed via other rest tools also ex: http://dev.knightlogistics.com/webapi/api/User/SignIn and pass parameters to get the token.
 
 ![signin](https://user-images.githubusercontent.com/11072932/37146046-a86d7110-22e8-11e8-8e8d-477aefd47ea3.png)
