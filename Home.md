@@ -9,11 +9,12 @@ http://dev.knightlogistics.com/webapi//swagger/ui/index#/
 
 
 Bearer Token-based Authentication is used in Getting data. The token has to be obtained by calling /api/user/SignIn method by providing the parameter in it.
-This url can be accessed via other rest tool alsp ex: http://dev.knightlogistics.com/webapi/api/User/SignIn and pass parameters to get the token
+This URL can be accessed via other rest tools also ex: http://dev.knightlogistics.com/webapi/api/User/SignIn and pass parameters to get the token.
 
 ![signin](https://user-images.githubusercontent.com/11072932/37146046-a86d7110-22e8-11e8-8e8d-477aefd47ea3.png)
 
-on Submission of the request following result is received
+on Submission of the request following result is received.
+
 ![signin-result](https://user-images.githubusercontent.com/11072932/37146289-4f66c638-22e9-11e8-9a59-7e56fbc0d7f6.png)
 
 
