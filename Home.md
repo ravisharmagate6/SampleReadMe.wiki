@@ -17,4 +17,8 @@ on Submission of the request following result is received.
 
 ![signin-result](https://user-images.githubusercontent.com/11072932/37146289-4f66c638-22e9-11e8-9a59-7e56fbc0d7f6.png)
 
+After Getting the token call the API method to get data. for example:
+
+![get-my-loads](https://user-images.githubusercontent.com/11072932/37147557-5600b3f6-22ed-11e8-8c13-ec3b11d199fa.png)
+
 
